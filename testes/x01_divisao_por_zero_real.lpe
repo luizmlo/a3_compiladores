@@ -1,0 +1,4 @@
+INICIO
+  VAR real z = 0.0
+  ESCREVA 5 / z
+FIM

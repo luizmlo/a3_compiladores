@@ -1,0 +1,16 @@
+// Fatorial com ENQUANTO. Declarações sem tipo: o tipo é inferido (VAR f = 1 -> inteiro)
+inicio
+  var n = 0
+  escreva "Calcular o fatorial de:"
+  leia N                       // identificadores não diferenciam maiúsculas
+
+  VAR f = 1
+  VAR contador = n
+  ENQUANTO contador > 1 FACA
+    f <- f * contador
+    contador <- contador - 1
+  FIMENQUANTO
+
+  ESCREVA "Resultado:"
+  ESCREVA f
+fim

@@ -1,0 +1,4 @@
+INICIO
+  VAR real x = 1.5E3
+  ESCREVA x
+FIM

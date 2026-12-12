@@ -1,0 +1,4 @@
+INICIO
+  ESCREVA "esta linha NAO deve aparecer"
+  VAR inteiro x = "texto"
+FIM

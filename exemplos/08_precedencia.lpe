@@ -1,0 +1,19 @@
+// Precedência e tipos dos operadores (seção 7)
+INICIO
+  VAR inteiro resultado1 = 2 + 3 * 4
+  VAR inteiro resultado2 = (2 + 3) * 4
+  VAR real divisao = 10 / 4
+  VAR real exata = 4 / 2                     // toda divisão é real
+  VAR inteiro negativo = -2 * 3 + 10
+  VAR logico teste = NAO resultado1 > resultado2 OU FALSO
+  VAR logico misto = 2 == 2.0                // inteiro e real podem ser comparados
+
+  ESCREVA resultado1   // 14
+  ESCREVA resultado2   // 20
+  ESCREVA divisao      // 2.5
+  ESCREVA exata        // 2.0
+  ESCREVA negativo     // 4
+  ESCREVA teste        // VERDADEIRO
+  ESCREVA misto        // VERDADEIRO
+  ESCREVA "texto com // dentro nao e comentario"
+FIM

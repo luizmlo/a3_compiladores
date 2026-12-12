@@ -1,0 +1,9 @@
+INICIO
+  VAR inteiro i = 0
+  ENQUANTO i < 3 FACA
+    VAR inteiro dobro = i * 2
+    ESCREVA dobro
+    i <- i + 1
+  FIMENQUANTO
+  ESCREVA dobro
+FIM

@@ -1,0 +1,3 @@
+INICIO
+  VAR logico b = FALSO E (1 / 0 > 0)
+FIM

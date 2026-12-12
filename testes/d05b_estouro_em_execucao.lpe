@@ -1,0 +1,5 @@
+INICIO
+  VAR x = 9223372036854775807
+  ESCREVA x
+  x <- x + 1
+FIM

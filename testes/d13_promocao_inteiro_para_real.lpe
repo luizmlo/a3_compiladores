@@ -1,0 +1,6 @@
+INICIO
+  VAR real x = 5
+  ESCREVA x
+  x <- 2 * 3
+  ESCREVA x
+FIM

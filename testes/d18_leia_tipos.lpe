@@ -1,0 +1,14 @@
+INICIO
+  VAR inteiro i = 0
+  VAR real r = 0
+  VAR texto t = ""
+  VAR logico l = FALSO
+  LEIA i
+  LEIA r
+  LEIA t
+  LEIA l
+  ESCREVA i
+  ESCREVA r
+  ESCREVA t
+  ESCREVA l
+FIM

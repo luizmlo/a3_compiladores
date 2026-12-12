@@ -1,0 +1,10 @@
+INICIO
+  VAR inteiro x = 5
+  SE x > 0 ENTAO
+    SE x > 3 ENTAO
+      ESCREVA "grande"
+    FIMSE
+  SENAO
+    ESCREVA "negativo"
+  FIMSE
+FIM

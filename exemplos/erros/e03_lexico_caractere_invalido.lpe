@@ -1,0 +1,3 @@
+INICIO
+  VAR inteiro total = 10 % 3
+FIM

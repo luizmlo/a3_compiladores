@@ -1,0 +1,4 @@
+INICIO
+  VAR logico ok = FALSO
+  LEIA ok
+FIM

@@ -1,0 +1,2 @@
+Erro sintático na linha 2: operadores relacionais não podem ser encadeados (como em a < b < c); use E: a < b E b < c.
+[codigo 3]

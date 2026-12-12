@@ -1,0 +1,3 @@
+INICIO
+  VAR texto s = "a" + "b"
+FIM

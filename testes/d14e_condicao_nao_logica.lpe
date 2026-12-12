@@ -1,0 +1,6 @@
+INICIO
+  VAR inteiro x = 1
+  ENQUANTO x FACA
+    x <- x - 1
+  FIMENQUANTO
+FIM

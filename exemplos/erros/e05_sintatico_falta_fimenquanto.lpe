@@ -1,0 +1,6 @@
+INICIO
+  VAR inteiro c = 1
+  ENQUANTO c <= 3 FACA
+    ESCREVA c
+    c <- c + 1
+FIM

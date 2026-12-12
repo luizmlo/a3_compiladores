@@ -1,0 +1,8 @@
+INICIO
+  VAR texto s = "10"
+  SE s == 10 ENTAO
+    ESCREVA "igual"
+  SENAO
+    ESCREVA "diferente"
+  FIMSE
+FIM

@@ -1,0 +1,4 @@
+INICIO
+  VAR texto nome = "Ana"
+  VAR inteiro dobro = nome * 2
+FIM

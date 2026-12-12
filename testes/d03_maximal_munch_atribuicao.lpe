@@ -1,0 +1,8 @@
+INICIO
+  VAR inteiro x = 0
+  SE x<-1 ENTAO
+    ESCREVA "x menor que -1"
+  SENAO
+    ESCREVA "nao"
+  FIMSE
+FIM

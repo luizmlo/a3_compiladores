@@ -1,0 +1,8 @@
+INICIO
+  SE FALSO ENTAO
+    VAR inteiro x = 1
+  SENAO
+    ESCREVA "x existe, mas sua declaracao nao rodou"
+  FIMSE
+  ESCREVA x
+FIM

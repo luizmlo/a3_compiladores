@@ -1,0 +1,3 @@
+9223372036854775807
+Erro de execução na linha 4: estouro de inteiro: o resultado não cabe em 64 bits.
+[codigo 5]

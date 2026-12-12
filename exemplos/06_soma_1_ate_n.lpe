@@ -1,0 +1,22 @@
+// ENQUANTO com SE dentro: soma 1 + 2 + ... + n
+INICIO
+  VAR inteiro n = 0
+  ESCREVA "Somar ate:"
+  LEIA n
+
+  VAR inteiro i = 1
+  VAR inteiro soma = 0
+  ENQUANTO i <= n FACA
+    soma <- soma + i
+    SE i == n ENTAO
+      ESCREVA "ultimo termo:"
+    SENAO
+      ESCREVA "termo:"
+    FIMSE
+    ESCREVA i
+    i <- i + 1
+  FIMENQUANTO
+
+  ESCREVA "Soma ="
+  ESCREVA soma
+FIM

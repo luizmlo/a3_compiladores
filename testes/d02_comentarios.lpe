@@ -1,0 +1,8 @@
+// comentário em linha isolada
+INICIO // depois de INICIO
+  VAR x = 10 + 5   // comentário depois do comando
+  ESCREVA x
+  ESCREVA "http://site.com // isto e texto"
+  ESCREVA ""
+FIM
+// comentário depois de FIM é permitido

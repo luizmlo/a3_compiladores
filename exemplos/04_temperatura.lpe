@@ -1,0 +1,11 @@
+// Leitura -> cálculo -> resultado: converte Celsius para Fahrenheit
+INICIO
+  VAR real celsius = 0
+  ESCREVA "Temperatura em graus Celsius:"
+  LEIA celsius
+
+  VAR real fahrenheit = celsius * 9 / 5 + 32   // a divisão sempre produz real
+
+  ESCREVA "Em Fahrenheit:"
+  ESCREVA fahrenheit
+FIM

@@ -1,0 +1,6 @@
+INICIO
+  VAR texto s = "LPE"
+  ESCREVA s == "LPE"
+  ESCREVA s != "lpe"
+  ESCREVA VERDADEIRO == FALSO
+FIM

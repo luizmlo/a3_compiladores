@@ -1,0 +1,4 @@
+INICIO
+  VAR inteiro x = 1
+  VAR real x = 2.5
+FIM

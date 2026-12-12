@@ -1,0 +1,5 @@
+INICIO
+  VAR real x = 0
+  ESCREVA "Digite:"
+  LEIA x
+FIM

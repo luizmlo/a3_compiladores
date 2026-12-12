@@ -1,0 +1,4 @@
+INICIO
+  VAR inteiro i = 0
+  LEIA i
+FIM

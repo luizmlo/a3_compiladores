@@ -1,0 +1,6 @@
+inicio
+  Var Inteiro Idade = 20
+  escreva IDADE
+  idade <- idade + 1
+  Escreva idade
+FiM

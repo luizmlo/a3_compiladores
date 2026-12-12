@@ -1,0 +1,6 @@
+INICIO
+  VAR inteiro idade = 0
+  ESCREVA "Digite sua idade:"
+  LEIA idade
+  ESCREVA idade
+FIM

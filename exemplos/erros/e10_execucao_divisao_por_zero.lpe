@@ -1,0 +1,8 @@
+INICIO
+  VAR real a = 0
+  VAR real b = 0
+  ESCREVA "Dividendo e divisor:"
+  LEIA a
+  LEIA b
+  ESCREVA a / b
+FIM

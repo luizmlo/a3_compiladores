@@ -1,0 +1,8 @@
+INICIO
+  VAR inteiro x = 3
+  ESCREVA NAO x > 5
+  ESCREVA NAO x > 5 E x > 1
+  ESCREVA - -x
+  ESCREVA -(2 + 3) * 2
+  ESCREVA VERDADEIRO OU FALSO E FALSO
+FIM

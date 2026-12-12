@@ -1,0 +1,3 @@
+x existe, mas sua declaracao nao rodou
+Erro de execução na linha 7: a variável “x” ainda não recebeu valor (a declaração dela não foi executada).
+[codigo 5]

@@ -1,0 +1,6 @@
+INICIO
+  VAR inteiro x = 5
+  SE x > 3 ENTAO
+    ESCREVA "maior"
+  FIMSE
+FIM

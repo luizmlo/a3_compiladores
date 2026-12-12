@@ -1,0 +1,24 @@
+// Lê três números e mostra o maior (operadores lógicos E)
+INICIO
+  VAR real a = 0
+  VAR real b = 0
+  VAR real c = 0
+  ESCREVA "Digite tres numeros:"
+  LEIA a
+  LEIA b
+  LEIA c
+
+  VAR real maior = 0
+  SE a >= b E a >= c ENTAO
+    maior <- a
+  SENAO
+    SE b >= c ENTAO
+      maior <- b
+    SENAO
+      maior <- c
+    FIMSE
+  FIMSE
+
+  ESCREVA "O maior e:"
+  ESCREVA maior
+FIM

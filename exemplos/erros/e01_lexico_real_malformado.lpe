@@ -1,0 +1,4 @@
+INICIO
+  VAR real taxa = 5.
+  ESCREVA taxa
+FIM

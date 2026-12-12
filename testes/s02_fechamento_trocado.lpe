@@ -1,0 +1,6 @@
+INICIO
+  VAR inteiro x = 5
+  ENQUANTO x > 0 FACA
+    x <- x - 1
+  FIMSE
+FIM

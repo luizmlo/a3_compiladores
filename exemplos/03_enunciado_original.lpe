@@ -1,0 +1,30 @@
+// Exemplo da seção 15 EXATAMENTE como está no enunciado.
+// A linha 7 tem "VAR real = 0" (falta o nome "media"): erro sintático (decisão D7).
+INICIO
+  VAR texto nome = ""
+  VAR real nota1 = 0
+  VAR real nota2 = 0
+  VAR real = 0
+
+ ESCREVA "Nome do aluno:"
+ LEIA nome
+
+ ESCREVA "Primeira nota:"
+ LEIA nota1
+
+ ESCREVA "Segunda nota:"
+ LEIA nota2
+
+ media <- (nota1 + nota2) / 2
+
+ ESCREVA "Aluno:"
+ ESCREVA nome
+ ESCREVA "Media:"
+ ESCREVA media
+
+  SE media >= 7 ENTAO
+    ESCREVA "Aprovado"
+  SENAO
+    ESCREVA "Reprovado"
+  FIMSE
+FIM

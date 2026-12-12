@@ -1,0 +1,8 @@
+INICIO
+  SE FALSO ENTAO
+    VAR inteiro x = 1
+  SENAO
+    LEIA x
+  FIMSE
+  ESCREVA x
+FIM
